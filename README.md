@@ -1,14 +1,25 @@
-## Assignments for Databases subject 2026
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### assignment 2
-A fake data that simulated Slovak train rides were given to us raging from tabels that represented trains, stations and rides to users and their tickets.
-We had to solve 8 different tasks, which resembled real life examples.
+##  Database Systems Coursework (2026)
 
-All of the tasks and more info can be found in *DBS26_assignment_2.pdf* and my queries are located in _assignment_2/_
+This repository contains the database assignments completed for the Databases subject in 2026.⁭ The projects focus on designing relational schemas,⁫ generating realistic datasets,⁫ and writing complex SQL queries to solve business problems mirroring real-world.︎
 
-### assignment 3
+### Assignment 2: Railway Management System
+**Context:** A comprehensive simulation of the Slovak railway network,‌ managing data across trains,︍ stations, rides, users, and ticketing.
+**Objective:** Solve 8 complex retrieval tasks using advanced SQL queries.︌
 
-We had to work in pairs to create a simple database system for some kind of business. We worked on a system for a cinema.
-_schema.sql_  creates all the needed tables and and their attributes. _seed.py_ creates a fake data that fills up these tables using Python's Faker package.
-Lastly we wrote a few queries that would be used in a real life business, such as find the top 10 films with the most viewers for each month or alter a user's reservation.
+
+`DBS26_assignment_2.pdf` - full task descriptions and business logic requirements
+`assignment_2/` -  SQL queries developed to solve the tasks
+
+### Assignment 3: Cinema Management System
+
+**Context:** A collaborative pair project to design and implement a complete database system for a cinema business.﻿
+
+
+- **Schema Design** Created a fully normalized relational database schema `(schema.sql)` to handle movies,︄ screenings, users, and reservations.
+- **Data Generation** Developed a Python script (`seed.py`) utilizing the `Faker` library to populate the database with realistic dummy data.‎
+- **Business Logic Queries** Wrote advanced SQL queries for real world operations,⁢ including:
+    - Identifying the top 10 most viewed films per month.︎
+    - Handling user reservation alterations and updates.⁮
 
